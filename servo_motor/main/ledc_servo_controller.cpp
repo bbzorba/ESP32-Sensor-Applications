@@ -13,7 +13,7 @@ static constexpr gpio_num_t SERVO_PIN = GPIO_NUM_13;
 
 class SimpleServo {
 public:
-	// Configure defaults: 50 Hz, 16-bit resolution, 1000-2000us pulse range
+	// Configure defaults: 50 Hz, 16-bit resolution, 500-2500us pulse range
 	SimpleServo(gpio_num_t pin,
 				ledc_channel_t channel = LEDC_CHANNEL_0,
 				ledc_timer_t timer = LEDC_TIMER_0,
@@ -136,4 +136,3 @@ extern "C" void app_main(void) {
 		vTaskDelay(pdMS_TO_TICKS(1000));
 	}
 }
-

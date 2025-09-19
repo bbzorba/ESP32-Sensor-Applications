@@ -1,2 +1,2 @@
-idf_component_register(SRCS "servo_motor_controller.cpp"
+idf_component_register(SRCS "mcpwm_servo_controller.cpp"
                     INCLUDE_DIRS ".")
