@@ -11,7 +11,6 @@
 #include "esp_log.h"
 #include "nvs_flash.h"
 #include "esp_sntp.h"
-#include "lwip/apps/sntp.h"
 #include "driver/gpio.h"
 #include "esp_http_server.h" // For the basic web server
 
@@ -134,7 +133,7 @@ static esp_err_t http_server_handler(httpd_req_t *req) {
     time_t now;
     struct tm timeinfo;
     char time_buf[64];
-    char html_response[256];
+    char html_response[320];
 
     time(&now);
     localtime_r(&now, &timeinfo);

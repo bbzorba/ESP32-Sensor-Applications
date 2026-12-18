@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <inttypes.h>
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
 #include "esp_attr.h"
@@ -60,12 +61,12 @@ extern "C" void app_main(void)
 
     while (1) {
         for (uint32_t angle = 0; angle <= SERVO_MAX_DEGREE; angle++) {
-            printf("Setting angle to %d degrees\n", angle);
+            printf("Setting angle to %" PRIu32 " degrees\n", (uint32_t)angle);
             servo.set_angle(angle);
             vTaskDelay(pdMS_TO_TICKS(100)); // Delay to allow servo to reach position
         }
         for (int32_t angle = SERVO_MAX_DEGREE; angle >= 0; angle--) {
-            printf("Setting angle to %d degrees\n", angle);
+            printf("Setting angle to %" PRIu32 " degrees\n", (uint32_t)angle);
             servo.set_angle(angle);
             vTaskDelay(pdMS_TO_TICKS(100)); // Delay to allow servo to reach position
         }
