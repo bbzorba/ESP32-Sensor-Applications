@@ -2,6 +2,8 @@
 
 This repository is a collection of various embedded projects developed using the ESP-IDF framework for the ESP32 WROOM 32 module. Each subdirectory within this repository will contain a self-contained ESP-IDF project.
 
+How the code is built, flashed, started and debugged is described in [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Getting Started
 
 To build and flash these projects onto your ESP32 without pulling the repository from this git repository, you'll need to set up your development environment.
